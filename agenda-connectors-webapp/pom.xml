@@ -3,7 +3,7 @@
   <parent>
     <groupId>org.exoplatform.addons.agenda-connectors</groupId>
     <artifactId>agenda-connectors-parent</artifactId>
-    <version>8.0.x-SNAPSHOT</version>
+    <version>8.0.0-20261223</version>
   </parent>
   <artifactId>agenda-connectors-webapp</artifactId>
   <packaging>war</packaging>
